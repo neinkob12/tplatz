@@ -43,3 +43,11 @@ Name: **Therapie-Finder** (own name, Elona visual style, not presented as an Elo
 - Core screens: onboarding + search + list, email composer + follow-ups, call mode + anxiety help, tracker + Kostenerstattung PDF.
 
 Design canvas (private until shared): https://claude.ai/artifact/UJw7MKBacb8CoQe1MuAdBR
+
+## Design feedback (round 1, screen 1A)
+- 1A (step by step, off-white background, green pill buttons) is the preferred look for colours and buttons.
+- Language is the first onboarding step (DE / EN / TR); the whole flow follows that choice.
+- Distance: km is the first and default option (5 km), then transit, bike, car.
+- Video therapy is opt-in, not pre-selected.
+- Crisis step: the question itself is the heading ("dir selbst oder anderen"), hotline number shown directly under "Ja, oder ich bin unsicher", wording "Egal wann".
+- No privacy reassurance line on the location step.
